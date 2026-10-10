@@ -1,3 +1,8 @@
+# Disclaimer
+THIS IS 100% VIBE CODDED I WAS IN VACATION WHILE DOING THIS SO I USED AI SINCE I DIDN’T HAD THE POSSIBILITY OF USING MY PC
+
+
+
 🧬 Pokémon R/S Mystery Event Injector V4.0
 
 Inject Pokémon Ruby & Sapphire Mystery Event (.me3) data directly into save files, entirely in your browser.
